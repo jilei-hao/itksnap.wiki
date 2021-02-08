@@ -1,5 +1,7 @@
 # class GenericImageData
 ## Base Class
+## Location
+Logic/Framework/
 ## Description
 ## Members
 ### Methods
